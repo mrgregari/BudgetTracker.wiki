@@ -1,4 +1,3 @@
-Welcome to the BudgetTracker wiki!
 BudgetTracker — мобильное приложение для эффективного управления личными финансами.
 Позволяет:
 
